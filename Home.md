@@ -7,7 +7,7 @@
 <div class="content">
 <h1>Bannerlord Twitch Viewer Guide</h1>
 <p>Bannerlord Twitch (BLT) is a Twitch Integration mod for Mount & Blade II: Bannerlord. <br><br> As a viewer you can use channel point rewards (if available), and chat commands to interact with the game while the streamer is playing. <br><br> The primary feature of BLT is allowing you to 'adopt' a hero in the game. Your hero can either be a random hero already inside the game world, or a newly created one. Your hero equipment can be upgraded, or replaced with custom items or tournament reward items; however you will always equip the best item you have available in each actual slot. <br><br> Some examples of things you can do with your hero include 'summoning' your hero into battles that the streamer is taking part in, joining viewer tournaments, selecting your heroes 'class', unlocking special class powers, or creating new viewer clans. Everything saves with the game, so you can join for entire campaigns, while your heroes level whenever the campaign is being played. <br><br> If you aren't sure where to start, start with !help and !adopt</p>
-
+<div class="toc-container">
 <div class="commands">
 <a name="1"></a>
 <h1>Commands</h1>
@@ -120,7 +120,7 @@
 <div class="value">
 <p><strong class="value">Amount</strong>: 1</p>
 </div>
-<p>Costs 25000⦷</p>
+<p>Costs 100000⦷</p>
 </td>
 </tr>
 <tr>
@@ -139,6 +139,8 @@
 <p class=value><strong>Lead Config: </strong>Price=1000⦷, Challenge Heroes?=True</p>
 <p class=value><strong>Rename Config: </strong>Price=1000⦷</p>
 <p class=value><strong>Buy Noble Title Config: </strong>Price=20000⦷</p>
+<p class=value><strong>Create a banner:</strong>(bannerlord.party/banner/)
+For long banners: !clan banner start -> !clan banner {code} (repeat) -> !clan banner end</p>
 </td>
 </tr>
 <tr>
@@ -165,9 +167,11 @@
 <td>diplomacy</td>
 <td></td>
 <td>
-<p class=value><strong>Enabled Commands:</strong> War, Peace, Army, Poli</p>
-<p class=value><strong>War Config: </strong>Price=250000⦷Cooldown=21</p>
-<p class=value><strong>Peace Config: </strong>Price=100000⦷Cooldown=21</p>
+<p class=value><strong>Enabled Commands:</strong> War, Peace, Alliance, Trade, Army, Poli</p>
+<p class=value><strong>War Config: </strong>Price=250000⦷-Cooldown=21</p>
+<p class=value><strong>Peace Config: </strong>Price=100000⦷-</p>
+<p class=value><strong>Alliance Config: </strong>Price=100000⦷</p>
+<p class=value><strong>Trade Config: </strong>Price=50000⦷</p>
 <p class=value><strong>Army Config: </strong>Price=True⦷</p>
 <p class=value><strong>Policy Config: </strong>Price=50000⦷</p>
 </td>
@@ -252,9 +256,9 @@
 <td>Use to manage clan actions <br> Usage is <code>!kingdom (join/rebel/leave/stats) name </code> <br> Example: !kingdom join Aserai or !clan stats</td>
 <td>
 <p class=value><strong>Enabled Commands:</strong> Join, Merc, Rebel, Leave, Create, Stats</p>
-<p class=value><strong>Join Config: </strong>Max Clans=, Price=50000⦷, Allow Join Players Kingdom?=True</p>
-<p class=value><strong>Mercenary: </strong>50000⦷, </p>
-<p class=value><strong>Rebel Config: </strong>Price=250000⦷, Minimum Clan Tier=2</p>
+<p class=value><strong>Join Config: </strong>Max Clans=, Price=50000⦷, Player Kingdom Price=250000⦷, Allow Join Players Kingdom?=True</p>
+<p class=value><strong>Mercenary: </strong>Price=50000⦷, Player Kingdom Price=50000⦷, </p>
+<p class=value><strong>Rebel Config: </strong>Price=250000⦷, Allow Rebelling from BLT Kingdom?=True, From BLT Kingdom Price=1500000⦷, Minimum Clan Tier=2</p>
 <p class=value><strong>Create Config: </strong>Price=500000⦷, Minimum Clan Tier=3Minimum fiefs amount=2</p>
 </td>
 </tr>
@@ -315,10 +319,10 @@
 <p><strong class="value">Max retinue</strong>: 5</p>
 </div>
 <div class="value">
-<p><strong class="value">Tier costs</strong>: 1=20000⦷, 2=40000⦷, 3=60000⦷, 4=80000⦷, 5=100000⦷, 5=100000⦷, 6=120000⦷</p>
+<p><strong class="value">Tier costs</strong>: 1=20000⦷, 2=40000⦷, 3=60000⦷, 4=80000⦷, 5=100000⦷, 6=120000⦷</p>
 </div>
 <div class="value">
-<p><strong class="value">Allowed</strong>: Same culture only, Basic troops, Elite troops</p>
+<p><strong class="value">Allowed</strong>: Same culture only, Basic troops, Elite troops, Militia troops, Elite militia troops</p>
 </div>
 </td>
 </tr>
@@ -371,6 +375,23 @@
 <div class="value">
 <p><strong class="value">Allowed in</strong>: Field battle, Village battle, Siege battle, Hide-out</p>
 </div>
+</td>
+</tr>
+<tr>
+<td>tournament</td>
+<td>Join the tournament queue with your adopted hero. You can see the queue in the overlay. Each tournament can have up to 16 heroes in it, once it is full further heroes will remain in the queue for the next tournament.</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>buyfocus</td>
+<td>Adds Focuspoints to your hero</td>
+<td>
+<div class="value">
+<p><strong class="value">Tier costs</strong>: 1=30000⦷, 2=30000⦷, 3=30000⦷, 4=30000⦷, 5=30000⦷</p>
+</div>
+<p class=value>Skills:
+Medicine, Charm, Leadership, Trade, Bow, Boatswain, Steward, Scouting, Riding, Smithing, Engineering, One Handed, Two Handed, Polearm, Crossbow, Throwing, Athletics, Tactics, Roguery, Mariner, Shipmaster</p>
 </td>
 </tr>
 </table>
@@ -448,6 +469,15 @@
 </td>
 </tr>
 <tr>
+<td>Give Gold to Hero</td>
+<td>Transfer 500,000 gold to your hero.</td>
+<td>
+<div class="value">
+<p><strong class="value">Amount</strong>: 500000⦷</p>
+</div>
+</td>
+</tr>
+<tr>
 <td>Give Player Gold</td>
 <td>Transfer 10,000 gold to the streamers character, from your hero.</td>
 <td>
@@ -484,18 +514,15 @@
 </td>
 </tr>
 <tr>
-<td>Use Class Power</td>
-<td>Activate your class power on your hero, if you have one. The power will last for a limited period of time, indicated on the overlay.</td>
+<td>Tournament</td>
+<td>Join the tournament queue with your adopted hero. You can see the queue in the overlay. Each tournament can have up to 16 heroes in it, once it is full further heroes will remain in the queue for the next tournament.</td>
 <td>
 </td>
 </tr>
 <tr>
-<td>Give Gold to Hero</td>
-<td>Transfer 500,000 gold to your hero.</td>
+<td>Use Class Power</td>
+<td>Activate your class power on your hero, if you have one. The power will last for a limited period of time, indicated on the overlay.</td>
 <td>
-<div class="value">
-<p><strong class="value">Amount</strong>: 500000⦷</p>
-</div>
 </td>
 </tr>
 </table>
@@ -551,11 +578,11 @@
 <td>Equipment</td>
 <td>
 <p>OneHandedSword</p>
-<img class="equip-img" src="blt_img_7.png" alt="Spatha">
+<img class="equip-img" src="blt_img_7.png" alt="Winds Fury">
 </td>
 <td>
 <p>Shield</p>
-<img class="equip-img" src="blt_img_8.png" alt="Tribal Steppe Shield">
+<img class="equip-img" src="blt_img_8.png" alt="Round Shield">
 </td>
 </tr>
 </table>
@@ -646,7 +673,7 @@
 </td>
 <td>
 <p>OneHandedAxe</p>
-<img class="equip-img" src="blt_img_18.png" alt="Leatherbound Hardened Battle Axe">
+<img class="equip-img" src="blt_img_18.png" alt="Veteran Warrior Axe">
 </td>
 </tr>
 </table>
@@ -732,7 +759,7 @@
 </td>
 <td>
 <p>TwoHandedAxe</p>
-<img class="equip-img" src="blt_img_28.png" alt="Barghasts Great Axe">
+<img class="equip-img" src="blt_img_28.png" alt="Reinforced Ravens Wing Axe">
 </td>
 </tr>
 </table>
@@ -815,7 +842,7 @@
 </td>
 <td>
 <p>OneHandedSword</p>
-<img class="equip-img" src="blt_img_38.png" alt="Spatha">
+<img class="equip-img" src="blt_img_38.png" alt="Winds Fury">
 </td>
 </tr>
 </table>
@@ -972,15 +999,15 @@
 <td>Equipment</td>
 <td>
 <p>OneHandedLance</p>
-<img class="equip-img" src="blt_img_55.png" alt="Knobbed Short Spear">
+<img class="equip-img" src="blt_img_55.png" alt="Long Fine Steel Spear">
 </td>
 <td>
 <p>Shield</p>
-<img class="equip-img" src="blt_img_56.png" alt="Tribal Steppe Shield">
+<img class="equip-img" src="blt_img_56.png" alt="Round Shield">
 </td>
 <td>
 <p>OneHandedSword</p>
-<img class="equip-img" src="blt_img_57.png" alt="Spatha">
+<img class="equip-img" src="blt_img_57.png" alt="Winds Fury">
 </td>
 </tr>
 </table>
@@ -1063,15 +1090,15 @@
 <td>Equipment</td>
 <td>
 <p>OneHandedLance</p>
-<img class="equip-img" src="blt_img_65.png" alt="Knobbed Short Spear">
+<img class="equip-img" src="blt_img_65.png" alt="Long Fine Steel Spear">
 </td>
 <td>
 <p>Shield</p>
-<img class="equip-img" src="blt_img_66.png" alt="Tribal Steppe Shield">
+<img class="equip-img" src="blt_img_66.png" alt="Round Shield">
 </td>
 <td>
 <p>OneHandedMace</p>
-<img class="equip-img" src="blt_img_67.png" alt="Militia Pernach">
+<img class="equip-img" src="blt_img_67.png" alt="Judgement">
 </td>
 </tr>
 </table>
@@ -1080,7 +1107,7 @@
 <td>Mount</td>
 <td>
 <p>Camel</p>
-<img class="equip-img" src="blt_img_68.png" alt="Camel">
+<img class="equip-img" src="blt_img_68.png" alt="War Camel">
 </td>
 </tr>
 </table>
@@ -1166,7 +1193,7 @@
 </td>
 <td>
 <p>OneHandedSword</p>
-<img class="equip-img" src="blt_img_78.png" alt="Spatha">
+<img class="equip-img" src="blt_img_78.png" alt="Winds Fury">
 </td>
 </tr>
 </table>
@@ -1270,7 +1297,7 @@
 <td>Mount</td>
 <td>
 <p>Camel</p>
-<img class="equip-img" src="blt_img_90.png" alt="Camel">
+<img class="equip-img" src="blt_img_90.png" alt="War Camel">
 </td>
 </tr>
 </table>
@@ -1348,11 +1375,11 @@
 </td>
 <td>
 <p>ThrowingJavelins</p>
-<img class="equip-img" src="blt_img_98.png" alt="Jereed">
+<img class="equip-img" src="blt_img_98.png" alt="Hooked Javelin">
 </td>
 <td>
 <p>ThrowingJavelins</p>
-<img class="equip-img" src="blt_img_99.png" alt="Jereed">
+<img class="equip-img" src="blt_img_99.png" alt="Hooked Javelin">
 </td>
 </tr>
 </table>
@@ -1427,7 +1454,7 @@
 <td>Equipment</td>
 <td>
 <p>TwoHandedAxe</p>
-<img class="equip-img" src="blt_img_106.png" alt="Barghasts Great Axe">
+<img class="equip-img" src="blt_img_106.png" alt="Reinforced Ravens Wing Axe">
 </td>
 </tr>
 </table>
@@ -1670,6 +1697,13 @@
 <p>2.5</p>
 </td>
 <td>Retinue death chance percent (this determines the chance that a killing blow will actually kill the retinue, removing them from the adopted hero's retinue list)</td>
+</tr>
+<tr>
+<td>Secondary Retinue Death Chance Percent</td>
+<td>
+<p>2.5</p>
+</td>
+<td>Secondary retinue death chance percent (this determines the chance that a killing blow will actually kill the retinue, removing them from the adopted hero's retinue list)</td>
 </tr>
 </table>
 <a name="20"></a>
