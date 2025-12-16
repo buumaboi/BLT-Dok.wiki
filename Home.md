@@ -7,7 +7,6 @@
 <div class="content">
 <h1>Bannerlord Twitch Viewer Guide</h1>
 <p>Bannerlord Twitch (BLT) is a Twitch Integration mod for Mount & Blade II: Bannerlord. <br><br> As a viewer you can use channel point rewards (if available), and chat commands to interact with the game while the streamer is playing. <br><br> The primary feature of BLT is allowing you to 'adopt' a hero in the game. Your hero can either be a random hero already inside the game world, or a newly created one. Your hero equipment can be upgraded, or replaced with custom items or tournament reward items; however you will always equip the best item you have available in each actual slot. <br><br> Some examples of things you can do with your hero include 'summoning' your hero into battles that the streamer is taking part in, joining viewer tournaments, selecting your heroes 'class', unlocking special class powers, or creating new viewer clans. Everything saves with the game, so you can join for entire campaigns, while your heroes level whenever the campaign is being played. <br><br> If you aren't sure where to start, start with !help and !adopt</p>
-<div class="toc-container">
 
 <div class="commands">
 <a name="1"></a>
@@ -121,7 +120,7 @@
 <div class="value">
 <p><strong class="value">Amount</strong>: 1</p>
 </div>
-<p>Costs 250000⦷</p>
+<p>Costs 25000⦷</p>
 </td>
 </tr>
 <tr>
@@ -135,11 +134,11 @@
 <td>Use to manage clan actions <br> Usage is <code>!clan (join/create/lead/rename/stats/leave/buy title/banner) name </code> <br> Example: !clan join Banu Tammar or !clan stats</td>
 <td>
 <p class=value><strong>Enabled Commands:</strong> Join, Create, Lead, Rename, Stats, Fiefs, Leave, Buy Noble Title, Edit Banner</p>
-<p class=value><strong>Join Config: </strong>Max Heroes=50, Price=150000⦷, Allow Join Players Clan?=False</p>
-<p class=value><strong>Create Config: </strong>Price=1500000⦷, Renown=50, </p>
-<p class=value><strong>Lead Config: </strong>Price=1000000⦷, Challenge Heroes?=True</p>
-<p class=value><strong>Rename Config: </strong>Price=100000⦷</p>
-<p class=value><strong>Buy Noble Title Config: </strong>Price=200000⦷</p>
+<p class=value><strong>Join Config: </strong>Max Heroes=50, Price=1500⦷, Allow Join Players Clan?=False</p>
+<p class=value><strong>Create Config: </strong>Price=15000⦷, Renown=50, </p>
+<p class=value><strong>Lead Config: </strong>Price=1000⦷, Challenge Heroes?=True</p>
+<p class=value><strong>Rename Config: </strong>Price=1000⦷</p>
+<p class=value><strong>Buy Noble Title Config: </strong>Price=20000⦷</p>
 </td>
 </tr>
 <tr>
@@ -147,7 +146,7 @@
 <td>Selects a new class for your hero, updating your existing equipment to match the class requirements.<br>Usage is <code>!class (new class name)</code>, e.g. <code>!class archer</code>.</td>
 <td>
 <div class="value">
-<p><strong class="value">Tier costs</strong>: 1=5000⦷, 2=10000⦷, 3=20000⦷, 4=40000⦷, 5=80000⦷, 5=80000⦷, 6=160000⦷</p>
+<p><strong class="value">Tier costs</strong>: 1=5000⦷, 2=10000⦷, 3=20000⦷, 4=40000⦷, 5=60000⦷, 5=60000⦷, 6=100000⦷</p>
 </div>
 <p>Free if you do not already have a class</p>
 <p>Updates equipment to match new class</p>
@@ -184,7 +183,7 @@
 <td>Upgrades your heroes equipment tier, replacing any existing equipment of lower tier, except for custom items. The cost depends on the tier you are trying to upgrade to. <br> Usage is <code>!equip (blank for auto upgrade/tier number) </code> <br> Example: !equip 1 or !equip</td>
 <td>
 <div class="value">
-<p><strong class="value">Tier costs</strong>: 1=25000⦷, 2=50000⦷, 3=100000⦷, 4=200000⦷, 5=400000⦷, 6=1000000⦷</p>
+<p><strong class="value">Tier costs</strong>: 1=20000⦷, 2=40000⦷, 3=60000⦷, 4=80000⦷, 5=100000⦷, 6=120000⦷</p>
 </div>
 </td>
 </tr>
@@ -219,18 +218,11 @@
 </td>
 </tr>
 <tr>
-<td>heir</td>
-<td></td>
-<td>
-<p>HeirCommand settings for age, skills, gold, inheritance, equipment, and notifications.</p>
-</td>
-</tr>
-<tr>
 <td>hero</td>
 <td>Use to adjust hero physical features <br> Usage is <code>!hero gender (male/female) / !hero looks (appearance string) / !hero marry (culture/clan/name)</code> <br> Example: !hero gender male</td>
 <td>
 <p class=value><strong>Enabled Commands:</strong> Change Hero Gender, Change Hero AppearanceMarriage</p>
-<p class=value><strong>Gender Change Config: </strong>Price=50000⦷, Only on created heroes?=True</p>
+<p class=value><strong>Gender Change Config: </strong>Price=25000⦷, Only on created heroes?=True</p>
 <p class=value><strong>Marriage Config: </strong>Price=50000⦷, Only create spouse?=Allow choose by clan or name?=</p>
 </td>
 </tr>
@@ -260,10 +252,10 @@
 <td>Use to manage clan actions <br> Usage is <code>!kingdom (join/rebel/leave/stats) name </code> <br> Example: !kingdom join Aserai or !clan stats</td>
 <td>
 <p class=value><strong>Enabled Commands:</strong> Join, Merc, Rebel, Leave, Create, Stats</p>
-<p class=value><strong>Join Config: </strong>Max Clans=, Price=150000⦷, Allow Join Players Kingdom?=True</p>
+<p class=value><strong>Join Config: </strong>Max Clans=, Price=50000⦷, Allow Join Players Kingdom?=True</p>
 <p class=value><strong>Mercenary: </strong>50000⦷, </p>
-<p class=value><strong>Rebel Config: </strong>Price=2500000⦷, Minimum Clan Tier=2</p>
-<p class=value><strong>Create Config: </strong>Price=25000000⦷, Minimum Clan Tier=3Minimum fiefs amount=2</p>
+<p class=value><strong>Rebel Config: </strong>Price=250000⦷, Minimum Clan Tier=2</p>
+<p class=value><strong>Create Config: </strong>Price=500000⦷, Minimum Clan Tier=3Minimum fiefs amount=2</p>
 </td>
 </tr>
 <tr>
@@ -299,7 +291,7 @@
 <td>
 <p>Re-rolls your equipment at your current tier</p>
 <div class="value">
-<p><strong class="value">Tier costs</strong>: 1=10000⦷, 2=25000⦷, 3=50000⦷, 4=100000⦷, 5=200000⦷, 6=400000⦷</p>
+<p><strong class="value">Tier costs</strong>: 1=10000⦷, 2=20000⦷, 3=30000⦷, 4=40000⦷, 5=50000⦷, 6=60000⦷</p>
 </div>
 </td>
 </tr>
@@ -323,7 +315,7 @@
 <p><strong class="value">Max retinue</strong>: 5</p>
 </div>
 <div class="value">
-<p><strong class="value">Tier costs</strong>: 1=25000⦷, 2=50000⦷, 3=100000⦷, 4=200000⦷, 5=400000⦷, 5=400000⦷, 6=800000⦷</p>
+<p><strong class="value">Tier costs</strong>: 1=20000⦷, 2=40000⦷, 3=60000⦷, 4=80000⦷, 5=100000⦷, 5=100000⦷, 6=120000⦷</p>
 </div>
 <div class="value">
 <p><strong class="value">Allowed</strong>: Same culture only, Basic troops, Elite troops</p>
@@ -497,6 +489,15 @@
 <td>
 </td>
 </tr>
+<tr>
+<td>Give Gold to Hero</td>
+<td>Transfer 500,000 gold to your hero.</td>
+<td>
+<div class="value">
+<p><strong class="value">Amount</strong>: 500000⦷</p>
+</div>
+</td>
+</tr>
 </table>
 </div>
 <br>
@@ -550,11 +551,11 @@
 <td>Equipment</td>
 <td>
 <p>OneHandedSword</p>
-<img class="equip-img" src="blt_img_7.png" alt="Scalpel">
+<img class="equip-img" src="blt_img_7.png" alt="Spatha">
 </td>
 <td>
 <p>Shield</p>
-<img class="equip-img" src="blt_img_8.png" alt="Heavy Heater Shield">
+<img class="equip-img" src="blt_img_8.png" alt="Tribal Steppe Shield">
 </td>
 </tr>
 </table>
@@ -633,19 +634,19 @@
 <td>Equipment</td>
 <td>
 <p>Bow</p>
-<img class="equip-img" src="blt_img_15.png" alt="Mountain Hunting Bow">
+<img class="equip-img" src="blt_img_15.png" alt="Woodland Yew Bow">
 </td>
 <td>
 <p>Arrows</p>
-<img class="equip-img" src="blt_img_16.png" alt="Stacked Bodkin Arrows">
+<img class="equip-img" src="blt_img_16.png" alt="Range Arrows">
 </td>
 <td>
 <p>Arrows</p>
-<img class="equip-img" src="blt_img_17.png" alt="Stacked Bodkin Arrows">
+<img class="equip-img" src="blt_img_17.png" alt="Range Arrows">
 </td>
 <td>
 <p>OneHandedAxe</p>
-<img class="equip-img" src="blt_img_18.png" alt="Norse Hatchet">
+<img class="equip-img" src="blt_img_18.png" alt="Leatherbound Hardened Battle Axe">
 </td>
 </tr>
 </table>
@@ -719,19 +720,19 @@
 <td>Equipment</td>
 <td>
 <p>Bow</p>
-<img class="equip-img" src="blt_img_25.png" alt="Mountain Hunting Bow">
+<img class="equip-img" src="blt_img_25.png" alt="Woodland Yew Bow">
 </td>
 <td>
 <p>Arrows</p>
-<img class="equip-img" src="blt_img_26.png" alt="Stacked Bodkin Arrows">
+<img class="equip-img" src="blt_img_26.png" alt="Range Arrows">
 </td>
 <td>
 <p>Arrows</p>
-<img class="equip-img" src="blt_img_27.png" alt="Stacked Bodkin Arrows">
+<img class="equip-img" src="blt_img_27.png" alt="Range Arrows">
 </td>
 <td>
 <p>TwoHandedAxe</p>
-<img class="equip-img" src="blt_img_28.png" alt="Short Bill">
+<img class="equip-img" src="blt_img_28.png" alt="Barghasts Great Axe">
 </td>
 </tr>
 </table>
@@ -802,7 +803,7 @@
 <td>Equipment</td>
 <td>
 <p>Crossbow</p>
-<img class="equip-img" src="blt_img_35.png" alt="Heavy Crossbow">
+<img class="equip-img" src="blt_img_35.png" alt="Fine Light Crossbow">
 </td>
 <td>
 <p>Bolts</p>
@@ -814,7 +815,7 @@
 </td>
 <td>
 <p>OneHandedSword</p>
-<img class="equip-img" src="blt_img_38.png" alt="Scalpel">
+<img class="equip-img" src="blt_img_38.png" alt="Spatha">
 </td>
 </tr>
 </table>
@@ -888,7 +889,7 @@
 <td>Equipment</td>
 <td>
 <p>Crossbow</p>
-<img class="equip-img" src="blt_img_45.png" alt="Heavy Crossbow">
+<img class="equip-img" src="blt_img_45.png" alt="Fine Light Crossbow">
 </td>
 <td>
 <p>Bolts</p>
@@ -971,15 +972,15 @@
 <td>Equipment</td>
 <td>
 <p>OneHandedLance</p>
-<img class="equip-img" src="blt_img_55.png" alt="Jagged Spear">
+<img class="equip-img" src="blt_img_55.png" alt="Knobbed Short Spear">
 </td>
 <td>
 <p>Shield</p>
-<img class="equip-img" src="blt_img_56.png" alt="Heavy Heater Shield">
+<img class="equip-img" src="blt_img_56.png" alt="Tribal Steppe Shield">
 </td>
 <td>
 <p>OneHandedSword</p>
-<img class="equip-img" src="blt_img_57.png" alt="Scalpel">
+<img class="equip-img" src="blt_img_57.png" alt="Spatha">
 </td>
 </tr>
 </table>
@@ -988,7 +989,7 @@
 <td>Mount</td>
 <td>
 <p>Horse</p>
-<img class="equip-img" src="blt_img_58.png" alt="Battanian Thoroughbred">
+<img class="equip-img" src="blt_img_58.png" alt="Mule">
 </td>
 </tr>
 </table>
@@ -1062,11 +1063,11 @@
 <td>Equipment</td>
 <td>
 <p>OneHandedLance</p>
-<img class="equip-img" src="blt_img_65.png" alt="Jagged Spear">
+<img class="equip-img" src="blt_img_65.png" alt="Knobbed Short Spear">
 </td>
 <td>
 <p>Shield</p>
-<img class="equip-img" src="blt_img_66.png" alt="Heavy Heater Shield">
+<img class="equip-img" src="blt_img_66.png" alt="Tribal Steppe Shield">
 </td>
 <td>
 <p>OneHandedMace</p>
@@ -1153,19 +1154,19 @@
 <td>Equipment</td>
 <td>
 <p>Bow</p>
-<img class="equip-img" src="blt_img_75.png" alt="Mountain Hunting Bow">
+<img class="equip-img" src="blt_img_75.png" alt="Woodland Yew Bow">
 </td>
 <td>
 <p>Arrows</p>
-<img class="equip-img" src="blt_img_76.png" alt="Stacked Bodkin Arrows">
+<img class="equip-img" src="blt_img_76.png" alt="Range Arrows">
 </td>
 <td>
 <p>Arrows</p>
-<img class="equip-img" src="blt_img_77.png" alt="Stacked Bodkin Arrows">
+<img class="equip-img" src="blt_img_77.png" alt="Range Arrows">
 </td>
 <td>
 <p>OneHandedSword</p>
-<img class="equip-img" src="blt_img_78.png" alt="Scalpel">
+<img class="equip-img" src="blt_img_78.png" alt="Spatha">
 </td>
 </tr>
 </table>
@@ -1174,7 +1175,7 @@
 <td>Mount</td>
 <td>
 <p>Horse</p>
-<img class="equip-img" src="blt_img_79.png" alt="Battanian Thoroughbred">
+<img class="equip-img" src="blt_img_79.png" alt="Mule">
 </td>
 </tr>
 </table>
@@ -1248,15 +1249,15 @@
 <td>Equipment</td>
 <td>
 <p>Bow</p>
-<img class="equip-img" src="blt_img_86.png" alt="Mountain Hunting Bow">
+<img class="equip-img" src="blt_img_86.png" alt="Woodland Yew Bow">
 </td>
 <td>
 <p>Arrows</p>
-<img class="equip-img" src="blt_img_87.png" alt="Stacked Bodkin Arrows">
+<img class="equip-img" src="blt_img_87.png" alt="Range Arrows">
 </td>
 <td>
 <p>Arrows</p>
-<img class="equip-img" src="blt_img_88.png" alt="Stacked Bodkin Arrows">
+<img class="equip-img" src="blt_img_88.png" alt="Range Arrows">
 </td>
 <td>
 <p>TwoHandedGlaive</p>
@@ -1347,11 +1348,11 @@
 </td>
 <td>
 <p>ThrowingJavelins</p>
-<img class="equip-img" src="blt_img_98.png" alt="Hooked Javelin">
+<img class="equip-img" src="blt_img_98.png" alt="Jereed">
 </td>
 <td>
 <p>ThrowingJavelins</p>
-<img class="equip-img" src="blt_img_99.png" alt="Hooked Javelin">
+<img class="equip-img" src="blt_img_99.png" alt="Jereed">
 </td>
 </tr>
 </table>
@@ -1426,7 +1427,7 @@
 <td>Equipment</td>
 <td>
 <p>TwoHandedAxe</p>
-<img class="equip-img" src="blt_img_106.png" alt="Short Bill">
+<img class="equip-img" src="blt_img_106.png" alt="Barghasts Great Axe">
 </td>
 </tr>
 </table>
@@ -1921,4 +1922,3 @@
 </div>
 </div>
 </div></html></body>
-
