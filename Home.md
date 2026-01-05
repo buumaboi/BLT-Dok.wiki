@@ -7,33 +7,6 @@
 <div class="content">
 <h1>Bannerlord Twitch Viewer Guide</h1>
 <p>Bannerlord Twitch (BLT) is a Twitch Integration mod for Mount & Blade II: Bannerlord. <br><br> As a viewer you can use channel point rewards (if available), and chat commands to interact with the game while the streamer is playing. <br><br> The primary feature of BLT is allowing you to 'adopt' a hero in the game. Your hero can either be a random hero already inside the game world, or a newly created one. Your hero equipment can be upgraded, or replaced with custom items or tournament reward items; however you will always equip the best item you have available in each actual slot. <br><br> Some examples of things you can do with your hero include 'summoning' your hero into battles that the streamer is taking part in, joining viewer tournaments, selecting your heroes 'class', unlocking special class powers, or creating new viewer clans. Everything saves with the game, so you can join for entire campaigns, while your heroes level whenever the campaign is being played. <br><br> If you aren't sure where to start, start with !help and !adopt</p>
-<div class="toc-container">
-<h2 class="toc-title">Table of Contents</h2>
-<a href="#1"><h1 class="toc-h1">Commands</h1></a>
-<a href="#2"><h1 class="toc-h1">Channel Point Rewards</h1></a>
-<a href="#3"><h1 class="toc-h1">Classes</h1></a>
-<a href="#4"><h2 class="toc-h2">infantry</h2></a>
-<a href="#5"><h2 class="toc-h2">archer</h2></a>
-<a href="#6"><h2 class="toc-h2">heavyarcher</h2></a>
-<a href="#7"><h2 class="toc-h2">crossbow</h2></a>
-<a href="#8"><h2 class="toc-h2">heavycrossbow</h2></a>
-<a href="#9"><h2 class="toc-h2">cavalry</h2></a>
-<a href="#10"><h2 class="toc-h2">camelry</h2></a>
-<a href="#11"><h2 class="toc-h2">horsearcher</h2></a>
-<a href="#12"><h2 class="toc-h2">camelarcher</h2></a>
-<a href="#13"><h2 class="toc-h2">skirmisher</h2></a>
-<a href="#14"><h2 class="toc-h2">berserker</h2></a>
-<a href="#15"><h2 class="toc-h2">looter</h2></a>
-<a href="#16"><h1 class="toc-h1">Common Config</h1></a>
-<a href="#17"><h2 class="toc-h2">General</h2></a>
-<a href="#18"><h2 class="toc-h2">Battle</h2></a>
-<a href="#19"><h2 class="toc-h2">Death</h2></a>
-<a href="#20"><h2 class="toc-h2">XP</h2></a>
-<a href="#21"><h2 class="toc-h2">Kill Rewards</h2></a>
-<a href="#22"><h2 class="toc-h2">Battle End Rewards</h2></a>
-<a href="#23"><h2 class="toc-h2">Kill Streaks</h2></a>
-<a href="#24"><h2 class="toc-h2">Achievements</h2></a>
-</div>
 <div class="commands">
 <a name="1"></a>
 <h1>Commands</h1>
