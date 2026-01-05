@@ -8,6 +8,32 @@
 <h1>Bannerlord Twitch Viewer Guide</h1>
 <p>Bannerlord Twitch (BLT) is a Twitch Integration mod for Mount & Blade II: Bannerlord. <br><br> As a viewer you can use channel point rewards (if available), and chat commands to interact with the game while the streamer is playing. <br><br> The primary feature of BLT is allowing you to 'adopt' a hero in the game. Your hero can either be a random hero already inside the game world, or a newly created one. Your hero equipment can be upgraded, or replaced with custom items or tournament reward items; however you will always equip the best item you have available in each actual slot. <br><br> Some examples of things you can do with your hero include 'summoning' your hero into battles that the streamer is taking part in, joining viewer tournaments, selecting your heroes 'class', unlocking special class powers, or creating new viewer clans. Everything saves with the game, so you can join for entire campaigns, while your heroes level whenever the campaign is being played. <br><br> If you aren't sure where to start, start with !help and !adopt</p>
 <div class="toc-container">
+<h2 class="toc-title">Table of Contents</h2>
+<a href="#1"><h1 class="toc-h1">Commands</h1></a>
+<a href="#2"><h1 class="toc-h1">Channel Point Rewards</h1></a>
+<a href="#3"><h1 class="toc-h1">Classes</h1></a>
+<a href="#4"><h2 class="toc-h2">infantry</h2></a>
+<a href="#5"><h2 class="toc-h2">archer</h2></a>
+<a href="#6"><h2 class="toc-h2">heavyarcher</h2></a>
+<a href="#7"><h2 class="toc-h2">crossbow</h2></a>
+<a href="#8"><h2 class="toc-h2">heavycrossbow</h2></a>
+<a href="#9"><h2 class="toc-h2">cavalry</h2></a>
+<a href="#10"><h2 class="toc-h2">camelry</h2></a>
+<a href="#11"><h2 class="toc-h2">horsearcher</h2></a>
+<a href="#12"><h2 class="toc-h2">camelarcher</h2></a>
+<a href="#13"><h2 class="toc-h2">skirmisher</h2></a>
+<a href="#14"><h2 class="toc-h2">berserker</h2></a>
+<a href="#15"><h2 class="toc-h2">looter</h2></a>
+<a href="#16"><h1 class="toc-h1">Common Config</h1></a>
+<a href="#17"><h2 class="toc-h2">General</h2></a>
+<a href="#18"><h2 class="toc-h2">Battle</h2></a>
+<a href="#19"><h2 class="toc-h2">Death</h2></a>
+<a href="#20"><h2 class="toc-h2">XP</h2></a>
+<a href="#21"><h2 class="toc-h2">Kill Rewards</h2></a>
+<a href="#22"><h2 class="toc-h2">Battle End Rewards</h2></a>
+<a href="#23"><h2 class="toc-h2">Kill Streaks</h2></a>
+<a href="#24"><h2 class="toc-h2">Achievements</h2></a>
+</div>
 <div class="commands">
 <a name="1"></a>
 <h1>Commands</h1>
@@ -23,74 +49,6 @@
 <td>
 <div class="value">
 <p><strong class="value">Shows</strong>: Achievements, Tracked stats</p>
-</div>
-</td>
-</tr>
-<tr>
-<td>adopt</td>
-<td>Adopt a newly created Hero. Almost all other actions require an adopted hero.</td>
-<td>
-<p class=value>Newly created wanderer</p>
-<div class="value">
-<p><strong class="value">Starting Age Range</strong>: 18 to 25</p>
-</div>
-<div class="value">
-<p><strong class="value">Starting Gold</strong>: 50000</p>
-</div>
-<div class="value">
-<p><strong class="value">Starting Equipment Tier</strong>: 1</p>
-</div>
-<div class="value">
-<p><strong class="value">Starting Skills</strong>:</p>
-<table class="starting-skills">
-<tr>
-<th>Skill</th>
-<th>Level</th>
-</tr>
-<tr>
-<td>Melee</td>
-<td>50 to 125</td>
-</tr>
-<tr>
-<td>Ranged</td>
-<td>50 to 125</td>
-</tr>
-<tr>
-<td>Riding</td>
-<td>25 to 75</td>
-</tr>
-<tr>
-<td>Athletics</td>
-<td>25 to 75</td>
-</tr>
-</table>
-</div>
-</td>
-</tr>
-<tr>
-<td>adoptByCulture</td>
-<td>Adopt a randomly selected Hero, filtered by Culture <br> Can do "!adoptByCulture list" for a list of cultures</td>
-<td>
-<p class=value>Viewer selects hero by culture</p>
-<p class=value>Newly created wanderer</p>
-<div class="value">
-<p><strong class="value">Starting Gold</strong>: 50000</p>
-</div>
-<div class="value">
-<p><strong class="value">Starting Equipment Tier</strong>: 1</p>
-</div>
-<div class="value">
-<p><strong class="value">Starting Skills</strong>:</p>
-<table class="starting-skills">
-<tr>
-<th>Skill</th>
-<th>Level</th>
-</tr>
-<tr>
-<td>All</td>
-<td>25 to 75</td>
-</tr>
-</table>
 </div>
 </td>
 </tr>
@@ -113,14 +71,25 @@
 </td>
 </tr>
 <tr>
-<td>buyattribute</td>
-<td></td>
+<td>buyatt</td>
+<td>Add a attribute point to Hero</td>
 <td>
 <p>Provide the attribute name (or part of it) when calling this</p>
 <div class="value">
 <p><strong class="value">Amount</strong>: 1</p>
 </div>
-<p>Costs 100000⦷</p>
+<p>Costs 50000⦷</p>
+</td>
+</tr>
+<tr>
+<td>buyfoc</td>
+<td>Adds Focuspoints to your hero</td>
+<td>
+<div class="value">
+<p><strong class="value">Tier costs</strong>: 1=30000⦷, 2=40000⦷, 3=50000⦷, 4=60000⦷, 5=75000⦷</p>
+</div>
+<p class=value>Skills:
+Steward, One Handed, Charm, Leadership, Bow, Tactics, Athletics, Polearm, Trade, Smithing, Riding, Scouting, Medicine, Throwing, Two Handed, Crossbow, Engineering, Roguery, Mariner, Boatswain, Shipmaster</p>
 </td>
 </tr>
 <tr>
@@ -134,11 +103,11 @@
 <td>Use to manage clan actions <br> Usage is <code>!clan (join/create/lead/rename/stats/leave/buy title/banner) name </code> <br> Example: !clan join Banu Tammar or !clan stats</td>
 <td>
 <p class=value><strong>Enabled Commands:</strong> Join, Create, Lead, Rename, Stats, Fiefs, Leave, Buy Noble Title, Edit Banner</p>
-<p class=value><strong>Join Config: </strong>Max Heroes=50, Price=1500⦷, Allow Join Players Clan?=False</p>
-<p class=value><strong>Create Config: </strong>Price=15000⦷, Renown=50, </p>
-<p class=value><strong>Lead Config: </strong>Price=1000⦷, Challenge Heroes?=True</p>
-<p class=value><strong>Rename Config: </strong>Price=1000⦷</p>
-<p class=value><strong>Buy Noble Title Config: </strong>Price=20000⦷</p>
+<p class=value><strong>Join Config: </strong>Max Heroes=50, Price=10000⦷, Allow Join Players Clan?=False</p>
+<p class=value><strong>Create Config: </strong>Price=100000⦷, Renown=50, </p>
+<p class=value><strong>Lead Config: </strong>Price=10000⦷, Challenge Heroes?=True</p>
+<p class=value><strong>Rename Config: </strong>Price=5000⦷</p>
+<p class=value><strong>Buy Noble Title Config: </strong>Price=100000⦷</p>
 <p class=value><strong>Create a banner:</strong>(bannerlord.party/banner/)
 For long banners: !clan banner start -> !clan banner {code} (repeat) -> !clan banner end</p>
 </td>
@@ -148,7 +117,7 @@ For long banners: !clan banner start -> !clan banner {code} (repeat) -> !clan ba
 <td>Selects a new class for your hero, updating your existing equipment to match the class requirements.<br>Usage is <code>!class (new class name)</code>, e.g. <code>!class archer</code>.</td>
 <td>
 <div class="value">
-<p><strong class="value">Tier costs</strong>: 1=5000⦷, 2=10000⦷, 3=20000⦷, 4=40000⦷, 5=60000⦷, 5=60000⦷, 6=100000⦷</p>
+<p><strong class="value">Tier costs</strong>: 1=10000⦷, 2=25000⦷, 3=45000⦷, 4=70000⦷, 5=90000⦷, 5=90000⦷, 6=140000⦷</p>
 </div>
 <p>Free if you do not already have a class</p>
 <p>Updates equipment to match new class</p>
@@ -161,19 +130,6 @@ For long banners: !clan banner start -> !clan banner {code} (repeat) -> !clan ba
 <div class="value">
 <p><strong class="value">Shows</strong>: Custom item storage</p>
 </div>
-</td>
-</tr>
-<tr>
-<td>diplomacy</td>
-<td></td>
-<td>
-<p class=value><strong>Enabled Commands:</strong> War, Peace, Alliance, Trade, Army, Poli</p>
-<p class=value><strong>War Config: </strong>Price=250000⦷-Cooldown=21</p>
-<p class=value><strong>Peace Config: </strong>Price=100000⦷-</p>
-<p class=value><strong>Alliance Config: </strong>Price=100000⦷</p>
-<p class=value><strong>Trade Config: </strong>Price=50000⦷</p>
-<p class=value><strong>Army Config: </strong>Price=True⦷</p>
-<p class=value><strong>Policy Config: </strong>Price=50000⦷</p>
 </td>
 </tr>
 <tr>
@@ -216,18 +172,12 @@ For long banners: !clan banner start -> !clan banner {code} (repeat) -> !clan ba
 </td>
 </tr>
 <tr>
-<td>heal</td>
-<td>Heals your hero over time. Only works in battle, when your hero is summoned.</td>
-<td>
-</td>
-</tr>
-<tr>
 <td>hero</td>
 <td>Use to adjust hero physical features <br> Usage is <code>!hero gender (male/female) / !hero looks (appearance string) / !hero marry (culture/clan/name)</code> <br> Example: !hero gender male</td>
 <td>
 <p class=value><strong>Enabled Commands:</strong> Change Hero Gender, Change Hero AppearanceMarriage</p>
 <p class=value><strong>Gender Change Config: </strong>Price=25000⦷, Only on created heroes?=True</p>
-<p class=value><strong>Marriage Config: </strong>Price=50000⦷, Only create spouse?=Allow choose by clan or name?=</p>
+<p class=value><strong>Marriage Config: </strong>Price=50000⦷, Only create spouse?=False, Allow choose by clan or name?=True</p>
 </td>
 </tr>
 <tr>
@@ -255,11 +205,15 @@ For long banners: !clan banner start -> !clan banner {code} (repeat) -> !clan ba
 <td>kingdom</td>
 <td>Use to manage clan actions <br> Usage is <code>!kingdom (join/rebel/leave/stats) name </code> <br> Example: !kingdom join Aserai or !clan stats</td>
 <td>
-<p class=value><strong>Enabled Commands:</strong> Join, Merc, Rebel, Leave, Create, Stats</p>
-<p class=value><strong>Join Config: </strong>Max Clans=, Price=50000⦷, Player Kingdom Price=250000⦷, Allow Join Players Kingdom?=True</p>
+<p class=value><strong>Enabled Commands:</strong> Join, Merc, Rebel, Leave, Create, Vassal, Stats, Release, Expel, Tax</p>
+<p class=value><strong>Join Config: </strong>Max Clans=, Price=50000⦷, Allow Join Players Kingdom?=True, Player Kingdom Price=250000⦷</p>
 <p class=value><strong>Mercenary: </strong>Price=50000⦷, Player Kingdom Price=50000⦷, </p>
-<p class=value><strong>Rebel Config: </strong>Price=250000⦷, Allow Rebelling from BLT Kingdom?=True, From BLT Kingdom Price=1500000⦷, Minimum Clan Tier=2</p>
-<p class=value><strong>Create Config: </strong>Price=500000⦷, Minimum Clan Tier=3Minimum fiefs amount=2</p>
+<p class=value><strong>Rebel Config: </strong>Price=250000⦷, Allow Rebelling from BLT Kingdom?=True, From BLT Kingdom Price=200000⦷, Minimum Clan Tier=2</p>
+<p class=value><strong>Create Config: </strong>Price=300000⦷, Minimum Clan Tier=3, Minimum fiefs amount=2</p>
+<p class=value><strong>Vassal: </strong>Max vassals:3, Price=250000⦷</p>
+<p class=value><strong>Release: </strong>Price=50000⦷</p>
+<p class=value><strong>Expel: </strong>Price=100000⦷</p>
+<p class=value><strong>Tax: </strong>Min Rate=0%, Max Rate=50%</p>
 </td>
 </tr>
 <tr>
@@ -383,17 +337,6 @@ For long banners: !clan banner start -> !clan banner {code} (repeat) -> !clan ba
 <td>
 </td>
 </tr>
-<tr>
-<td>buyfocus</td>
-<td>Adds Focuspoints to your hero</td>
-<td>
-<div class="value">
-<p><strong class="value">Tier costs</strong>: 1=30000⦷, 2=30000⦷, 3=30000⦷, 4=30000⦷, 5=30000⦷</p>
-</div>
-<p class=value>Skills:
-Medicine, Charm, Leadership, Trade, Bow, Boatswain, Steward, Scouting, Riding, Smithing, Engineering, One Handed, Two Handed, Polearm, Crossbow, Throwing, Athletics, Tactics, Roguery, Mariner, Shipmaster</p>
-</td>
-</tr>
 </table>
 </div>
 <br>
@@ -405,6 +348,68 @@ Medicine, Charm, Leadership, Trade, Bow, Boatswain, Steward, Scouting, Riding, S
 <th>Command</th>
 <th>Description</th>
 <th>Settings</th>
+</tr>
+<tr>
+<td>Adopt a Hero by Culture</td>
+<td>Adopt a randomly selected Hero, filtered by Culture.  Enter "list" to get a list of cultures</td>
+<td>
+<p class=value>Viewer selects hero by culture</p>
+<p class=value>Newly created wanderer</p>
+<div class="value">
+<p><strong class="value">Starting Age Range</strong>: 18 to 25</p>
+</div>
+<div class="value">
+<p><strong class="value">Starting Gold</strong>: 0</p>
+</div>
+<div class="value">
+<p><strong class="value">Starting Equipment Tier</strong>: 1</p>
+</div>
+<div class="value">
+<p><strong class="value">Starting Skills</strong>:</p>
+<table class="starting-skills">
+<tr>
+<th>Skill</th>
+<th>Level</th>
+</tr>
+<tr>
+<td>All</td>
+<td>25 to 50</td>
+</tr>
+</table>
+</div>
+</td>
+</tr>
+<tr>
+<td>Adopt a Hero by Faction</td>
+<td>Adopt a randomly selected Hero, filtered by Faction.  Enter "list" to get a list of factions</td>
+<td>
+<p class=value>Viewer selects hero by faction</p>
+<div class="value">
+<p><strong class="value">Allowed</strong>: Noble, Wanderer</p>
+</div>
+<div class="value">
+<p><strong class="value">Starting Age Range</strong>: 18 to 25</p>
+</div>
+<div class="value">
+<p><strong class="value">Starting Gold</strong>: 0</p>
+</div>
+<div class="value">
+<p><strong class="value">Starting Equipment Tier</strong>: 1</p>
+</div>
+<div class="value">
+<p><strong class="value">Starting Skills</strong>:</p>
+<table class="starting-skills">
+<tr>
+<th>Skill</th>
+<th>Level</th>
+</tr>
+<tr>
+<td>All</td>
+<td>25 to 75</td>
+</tr>
+</table>
+</div>
+</td>
 </tr>
 <tr>
 <td>Adopt a Random Hero</td>
@@ -470,10 +475,10 @@ Medicine, Charm, Leadership, Trade, Bow, Boatswain, Steward, Scouting, Riding, S
 </tr>
 <tr>
 <td>Give Gold to Hero</td>
-<td>Transfer 500,000 gold to your hero.</td>
+<td>Transfer 50.000 gold to your hero.</td>
 <td>
 <div class="value">
-<p><strong class="value">Amount</strong>: 500000⦷</p>
+<p><strong class="value">Amount</strong>: 50000⦷</p>
 </div>
 </td>
 </tr>
@@ -578,11 +583,11 @@ Medicine, Charm, Leadership, Trade, Bow, Boatswain, Steward, Scouting, Riding, S
 <td>Equipment</td>
 <td>
 <p>OneHandedSword</p>
-<img class="equip-img" src="blt_img_7.png" alt="Winds Fury">
+<img class="equip-img" src="blt_img_7.png" alt="MoneyMaker">
 </td>
 <td>
 <p>Shield</p>
-<img class="equip-img" src="blt_img_8.png" alt="Round Shield">
+<img class="equip-img" src="blt_img_8.png" alt="Steel Ornamented Shield">
 </td>
 </tr>
 </table>
@@ -661,19 +666,19 @@ Medicine, Charm, Leadership, Trade, Bow, Boatswain, Steward, Scouting, Riding, S
 <td>Equipment</td>
 <td>
 <p>Bow</p>
-<img class="equip-img" src="blt_img_15.png" alt="Woodland Yew Bow">
+<img class="equip-img" src="blt_img_15.png" alt="Recurve Bow">
 </td>
 <td>
 <p>Arrows</p>
-<img class="equip-img" src="blt_img_16.png" alt="Range Arrows">
+<img class="equip-img" src="blt_img_16.png" alt="Barbed Arrows">
 </td>
 <td>
 <p>Arrows</p>
-<img class="equip-img" src="blt_img_17.png" alt="Range Arrows">
+<img class="equip-img" src="blt_img_17.png" alt="Barbed Arrows">
 </td>
 <td>
 <p>OneHandedAxe</p>
-<img class="equip-img" src="blt_img_18.png" alt="Veteran Warrior Axe">
+<img class="equip-img" src="blt_img_18.png" alt="Commoner Axe">
 </td>
 </tr>
 </table>
@@ -747,19 +752,19 @@ Medicine, Charm, Leadership, Trade, Bow, Boatswain, Steward, Scouting, Riding, S
 <td>Equipment</td>
 <td>
 <p>Bow</p>
-<img class="equip-img" src="blt_img_25.png" alt="Woodland Yew Bow">
+<img class="equip-img" src="blt_img_25.png" alt="Recurve Bow">
 </td>
 <td>
 <p>Arrows</p>
-<img class="equip-img" src="blt_img_26.png" alt="Range Arrows">
+<img class="equip-img" src="blt_img_26.png" alt="Barbed Arrows">
 </td>
 <td>
 <p>Arrows</p>
-<img class="equip-img" src="blt_img_27.png" alt="Range Arrows">
+<img class="equip-img" src="blt_img_27.png" alt="Barbed Arrows">
 </td>
 <td>
 <p>TwoHandedAxe</p>
-<img class="equip-img" src="blt_img_28.png" alt="Reinforced Ravens Wing Axe">
+<img class="equip-img" src="blt_img_28.png" alt="Bearded Axe">
 </td>
 </tr>
 </table>
@@ -830,19 +835,19 @@ Medicine, Charm, Leadership, Trade, Bow, Boatswain, Steward, Scouting, Riding, S
 <td>Equipment</td>
 <td>
 <p>Crossbow</p>
-<img class="equip-img" src="blt_img_35.png" alt="Fine Light Crossbow">
+<img class="equip-img" src="blt_img_35.png" alt="Hickory Crossbow">
 </td>
 <td>
 <p>Bolts</p>
-<img class="equip-img" src="blt_img_36.png" alt="Light Bolts">
+<img class="equip-img" src="blt_img_36.png" alt="Heavy Quarrels">
 </td>
 <td>
 <p>Bolts</p>
-<img class="equip-img" src="blt_img_37.png" alt="Light Bolts">
+<img class="equip-img" src="blt_img_37.png" alt="Heavy Quarrels">
 </td>
 <td>
 <p>OneHandedSword</p>
-<img class="equip-img" src="blt_img_38.png" alt="Winds Fury">
+<img class="equip-img" src="blt_img_38.png" alt="MoneyMaker">
 </td>
 </tr>
 </table>
@@ -916,15 +921,15 @@ Medicine, Charm, Leadership, Trade, Bow, Boatswain, Steward, Scouting, Riding, S
 <td>Equipment</td>
 <td>
 <p>Crossbow</p>
-<img class="equip-img" src="blt_img_45.png" alt="Fine Light Crossbow">
+<img class="equip-img" src="blt_img_45.png" alt="Hickory Crossbow">
 </td>
 <td>
 <p>Bolts</p>
-<img class="equip-img" src="blt_img_46.png" alt="Light Bolts">
+<img class="equip-img" src="blt_img_46.png" alt="Heavy Quarrels">
 </td>
 <td>
 <p>Bolts</p>
-<img class="equip-img" src="blt_img_47.png" alt="Light Bolts">
+<img class="equip-img" src="blt_img_47.png" alt="Heavy Quarrels">
 </td>
 <td>
 <p>TwoHandedSword</p>
@@ -999,15 +1004,15 @@ Medicine, Charm, Leadership, Trade, Bow, Boatswain, Steward, Scouting, Riding, S
 <td>Equipment</td>
 <td>
 <p>OneHandedLance</p>
-<img class="equip-img" src="blt_img_55.png" alt="Long Fine Steel Spear">
+<img class="equip-img" src="blt_img_55.png" alt="Heavy Knight Lance">
 </td>
 <td>
 <p>Shield</p>
-<img class="equip-img" src="blt_img_56.png" alt="Round Shield">
+<img class="equip-img" src="blt_img_56.png" alt="Steel Ornamented Shield">
 </td>
 <td>
 <p>OneHandedSword</p>
-<img class="equip-img" src="blt_img_57.png" alt="Winds Fury">
+<img class="equip-img" src="blt_img_57.png" alt="MoneyMaker">
 </td>
 </tr>
 </table>
@@ -1016,7 +1021,7 @@ Medicine, Charm, Leadership, Trade, Bow, Boatswain, Steward, Scouting, Riding, S
 <td>Mount</td>
 <td>
 <p>Horse</p>
-<img class="equip-img" src="blt_img_58.png" alt="Mule">
+<img class="equip-img" src="blt_img_58.png" alt="Palmatian">
 </td>
 </tr>
 </table>
@@ -1090,15 +1095,15 @@ Medicine, Charm, Leadership, Trade, Bow, Boatswain, Steward, Scouting, Riding, S
 <td>Equipment</td>
 <td>
 <p>OneHandedLance</p>
-<img class="equip-img" src="blt_img_65.png" alt="Long Fine Steel Spear">
+<img class="equip-img" src="blt_img_65.png" alt="Heavy Knight Lance">
 </td>
 <td>
 <p>Shield</p>
-<img class="equip-img" src="blt_img_66.png" alt="Round Shield">
+<img class="equip-img" src="blt_img_66.png" alt="Steel Ornamented Shield">
 </td>
 <td>
 <p>OneHandedMace</p>
-<img class="equip-img" src="blt_img_67.png" alt="Judgement">
+<img class="equip-img" src="blt_img_67.png" alt="Light Royal Mace">
 </td>
 </tr>
 </table>
@@ -1107,7 +1112,7 @@ Medicine, Charm, Leadership, Trade, Bow, Boatswain, Steward, Scouting, Riding, S
 <td>Mount</td>
 <td>
 <p>Camel</p>
-<img class="equip-img" src="blt_img_68.png" alt="War Camel">
+<img class="equip-img" src="blt_img_68.png" alt="Husnphree">
 </td>
 </tr>
 </table>
@@ -1181,19 +1186,19 @@ Medicine, Charm, Leadership, Trade, Bow, Boatswain, Steward, Scouting, Riding, S
 <td>Equipment</td>
 <td>
 <p>Bow</p>
-<img class="equip-img" src="blt_img_75.png" alt="Woodland Yew Bow">
+<img class="equip-img" src="blt_img_75.png" alt="Recurve Bow">
 </td>
 <td>
 <p>Arrows</p>
-<img class="equip-img" src="blt_img_76.png" alt="Range Arrows">
+<img class="equip-img" src="blt_img_76.png" alt="Barbed Arrows">
 </td>
 <td>
 <p>Arrows</p>
-<img class="equip-img" src="blt_img_77.png" alt="Range Arrows">
+<img class="equip-img" src="blt_img_77.png" alt="Barbed Arrows">
 </td>
 <td>
 <p>OneHandedSword</p>
-<img class="equip-img" src="blt_img_78.png" alt="Winds Fury">
+<img class="equip-img" src="blt_img_78.png" alt="MoneyMaker">
 </td>
 </tr>
 </table>
@@ -1202,7 +1207,7 @@ Medicine, Charm, Leadership, Trade, Bow, Boatswain, Steward, Scouting, Riding, S
 <td>Mount</td>
 <td>
 <p>Horse</p>
-<img class="equip-img" src="blt_img_79.png" alt="Mule">
+<img class="equip-img" src="blt_img_79.png" alt="Palmatian">
 </td>
 </tr>
 </table>
@@ -1276,19 +1281,19 @@ Medicine, Charm, Leadership, Trade, Bow, Boatswain, Steward, Scouting, Riding, S
 <td>Equipment</td>
 <td>
 <p>Bow</p>
-<img class="equip-img" src="blt_img_86.png" alt="Woodland Yew Bow">
+<img class="equip-img" src="blt_img_86.png" alt="Recurve Bow">
 </td>
 <td>
 <p>Arrows</p>
-<img class="equip-img" src="blt_img_87.png" alt="Range Arrows">
+<img class="equip-img" src="blt_img_87.png" alt="Barbed Arrows">
 </td>
 <td>
 <p>Arrows</p>
-<img class="equip-img" src="blt_img_88.png" alt="Range Arrows">
+<img class="equip-img" src="blt_img_88.png" alt="Barbed Arrows">
 </td>
 <td>
 <p>TwoHandedGlaive</p>
-<img class="equip-img" src="blt_img_89.png" alt="TA L101 SS92 SC183 H76">
+<img class="equip-img" src="blt_img_89.png" alt="Rhomphaia">
 </td>
 </tr>
 </table>
@@ -1297,7 +1302,7 @@ Medicine, Charm, Leadership, Trade, Bow, Boatswain, Steward, Scouting, Riding, S
 <td>Mount</td>
 <td>
 <p>Camel</p>
-<img class="equip-img" src="blt_img_90.png" alt="War Camel">
+<img class="equip-img" src="blt_img_90.png" alt="Husnphree">
 </td>
 </tr>
 </table>
@@ -1375,11 +1380,11 @@ Medicine, Charm, Leadership, Trade, Bow, Boatswain, Steward, Scouting, Riding, S
 </td>
 <td>
 <p>ThrowingJavelins</p>
-<img class="equip-img" src="blt_img_98.png" alt="Hooked Javelin">
+<img class="equip-img" src="blt_img_98.png" alt="Crafted Javelin">
 </td>
 <td>
 <p>ThrowingJavelins</p>
-<img class="equip-img" src="blt_img_99.png" alt="Hooked Javelin">
+<img class="equip-img" src="blt_img_99.png" alt="Crafted Javelin">
 </td>
 </tr>
 </table>
@@ -1454,7 +1459,7 @@ Medicine, Charm, Leadership, Trade, Bow, Boatswain, Steward, Scouting, Riding, S
 <td>Equipment</td>
 <td>
 <p>TwoHandedAxe</p>
-<img class="equip-img" src="blt_img_106.png" alt="Reinforced Ravens Wing Axe">
+<img class="equip-img" src="blt_img_106.png" alt="Bearded Axe">
 </td>
 </tr>
 </table>
@@ -1643,7 +1648,7 @@ Medicine, Charm, Leadership, Trade, Bow, Boatswain, Steward, Scouting, Riding, S
 <td>
 <p>Enabled</p>
 </td>
-<td>Shows the consecutive cooldowns (in seconds) for 10 summons</td>
+<td>Nametags</td>
 </tr>
 <tr>
 <td>Nametag width</td>
@@ -1665,6 +1670,13 @@ Medicine, Charm, Leadership, Trade, Bow, Boatswain, Steward, Scouting, Riding, S
 <p>24</p>
 </td>
 <td>Nametag fontsize</td>
+</tr>
+<tr>
+<td>Nametag toggle key</td>
+<td>
+<p>H</p>
+</td>
+<td>Case sensitive</td>
 </tr>
 </table>
 <a name="19"></a>
